@@ -1,0 +1,181 @@
+# One Render Blueprint for the live demos of the portfolio projects.
+# Every service is on Render's free plan: it sleeps after 15 minutes without visits
+# and takes about a minute to wake. Each demo reloads its made-up data when it starts.
+#
+# The PostgreSQL databases live in one free Neon project. Each service gets that
+# project's connection string as NEON_URL (asked for once, when the Blueprint is
+# created) and the name of its own database as DEMO_DB.
+
+services:
+  - type: web
+    name: livepoll-demo
+    runtime: docker
+    repo: https://github.com/csjony/livepoll
+    branch: main
+    plan: free
+    region: frankfurt
+    healthCheckPath: /
+    envVars:
+      - key: LIVEPOLL_DEMO
+        value: "1"
+      - key: DEMO_DB
+        value: livepoll
+      - key: NEON_URL
+        sync: false
+      - key: SECRET_KEY_BASE
+        generateValue: true
+
+  - type: web
+    name: rosterly-demo
+    runtime: docker
+    repo: https://github.com/csjony/rosterly
+    branch: main
+    dockerfilePath: ./demo.Dockerfile
+    plan: free
+    region: frankfurt
+    healthCheckPath: /actuator/health
+    envVars:
+      - key: DEMO_DB
+        value: rosterly
+      - key: NEON_URL
+        sync: false
+      - key: ROSTERLY_DEV_SECRET
+        generateValue: true
+
+  - type: web
+    name: bookable-demo
+    runtime: docker
+    repo: https://github.com/csjony/bookable
+    branch: main
+    plan: free
+    region: frankfurt
+    healthCheckPath: /config.json
+    envVars:
+      - key: APP_DEMO
+        value: "1"
+      - key: DEMO_DB
+        value: bookable
+      - key: NEON_URL
+        sync: false
+      - key: APP_SECRET
+        generateValue: true
+
+  - type: web
+    name: helpdesk-demo
+    runtime: docker
+    repo: https://github.com/csjony/django-helpdesk
+    branch: main
+    plan: free
+    region: frankfurt
+    healthCheckPath: /healthz
+    envVars:
+      # SQLite inside the container: the free disk resets on restart, and the demo reloads.
+      - key: HELPDESK_DEMO
+        value: "true"
+      - key: DB_ENGINE
+        value: sqlite
+      - key: WEB_CONCURRENCY
+        value: "2"
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+
+  - type: web
+    name: spendwise-demo
+    runtime: docker
+    repo: https://github.com/csjony/expense-api
+    branch: main
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    envVars:
+      - key: EXPENSE_DEMO
+        value: "true"
+      - key: DEMO_DB
+        value: expenses
+      - key: NEON_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+
+  - type: web
+    name: ledger-demo
+    runtime: docker
+    repo: https://github.com/csjony/go-ledger
+    branch: main
+    plan: free
+    region: frankfurt
+    healthCheckPath: /healthz
+    envVars:
+      - key: LEDGER_DEMO
+        value: "true"
+      - key: DEMO_DB
+        value: ledger
+      - key: NEON_URL
+        sync: false
+
+  - type: web
+    name: auth-server-demo
+    runtime: docker
+    repo: https://github.com/csjony/auth-server
+    branch: main
+    plan: free
+    region: frankfurt
+    healthCheckPath: /.well-known/openid-configuration
+    envVars:
+      - key: AUTH_DEMO
+        value: "true"
+      - key: DEMO_DB
+        value: auth
+      - key: NEON_URL
+        sync: false
+
+  - type: web
+    name: billing-demo
+    runtime: docker
+    repo: https://github.com/csjony/laravel-billing
+    branch: main
+    plan: free
+    region: frankfurt
+    healthCheckPath: /demo/config
+    envVars:
+      # Apache in this image listens on 8080.
+      - key: PORT
+        value: "8080"
+      - key: BILLING_DEMO
+        value: "true"
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: BILLING_TAX_RATE_BPS
+        value: "2000"
+      - key: DEMO_DB
+        value: billing
+      - key: NEON_URL
+        sync: false
+      - key: APP_KEY
+        generateValue: true
+      - key: BILLING_API_KEY
+        generateValue: true
+
+  - type: web
+    name: stockroom-demo
+    runtime: docker
+    repo: https://github.com/csjony/gin-inventory-api
+    branch: main
+    plan: free
+    region: frankfurt
+    healthCheckPath: /healthz
+    envVars:
+      - key: INVENTORY_DEMO
+        value: "true"
+      - key: APP_ENV
+        value: demo
+      # A free MongoDB Atlas cluster's connection string (Atlas runs as a replica set,
+      # which the multi-document transactions need).
+      - key: MONGO_URI
+        sync: false
+      - key: FIELD_ENCRYPTION_KEY
+        generateValue: true
