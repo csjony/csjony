@@ -40,17 +40,17 @@ Every project below has a demo page built by its own CI from a real run: screens
 | [Rosterly](https://github.com/csjony/rosterly) | Shift and leave planning: Spring Boot, Angular | [Demo](https://csjony.github.io/rosterly/) · [Live app](https://rosterly-demo.onrender.com/) |
 | [LivePoll](https://github.com/csjony/livepoll) | Live audience polls: Elixir, Phoenix LiveView | [Demo](https://csjony.github.io/livepoll/) · [Live app](https://livepoll-demo.onrender.com/) |
 | [Event RSVP](https://github.com/csjony/wp-event-rsvp) | WordPress plugin, runs in the browser with WordPress Playground | [Demo](https://csjony.github.io/wp-event-rsvp/) |
-| [Document search](https://github.com/csjony/semantic-search-express) | Search by meaning: Express, ChromaDB | [Demo](https://csjony.github.io/semantic-search-express/) |
+| [Document search](https://github.com/csjony/semantic-search-express) | Document library with cited answers: Express, ChromaDB; search it in your browser | [Demo](https://csjony.github.io/semantic-search-express/) |
 | [Docwise](https://github.com/csjony/docwise) | Cited answers from team docs: LangGraph, LlamaIndex, RAGAS | [Demo](https://csjony.github.io/docwise/) |
-| [AI support assistant](https://github.com/csjony/ai-support-assistant) | Claude support chat with redaction and a spending cap | [Demo](https://csjony.github.io/ai-support-assistant/) |
+| [AI support assistant](https://github.com/csjony/ai-support-assistant) | Claude support chat with redaction and a spending cap; try its guardrails live | [Demo](https://csjony.github.io/ai-support-assistant/) |
 | [Tunewright](https://github.com/csjony/tunewright) | Ticket classifier from raw data to a served model: Spark, LoRA | [Demo](https://csjony.github.io/tunewright/) |
 | [Tallybox](https://github.com/csjony/tallybox) | Receipt photos to expense records: Lambda, DynamoDB, Bedrock | [Demo](https://csjony.github.io/tallybox/) |
 | [Pulsewire](https://github.com/csjony/pulsewire) | Event ingestion: gRPC, Kafka, ClickHouse, Kubernetes | [Demo](https://csjony.github.io/pulsewire/) |
 | [Logsift](https://github.com/csjony/logsift) | Log search on the command line: Rust | [Demo](https://csjony.github.io/logsift/) |
-| [SEO audit CLI](https://github.com/csjony/seo-audit-cli) | Crawl audits and redirect checks: Python | [Demo](https://csjony.github.io/seo-audit-cli/) |
-| [Video pipeline](https://github.com/csjony/video-assembly-pipeline) | Videos from a JSON storyboard: FFmpeg | [Demo](https://csjony.github.io/video-assembly-pipeline/) |
-| [AWS deploy](https://github.com/csjony/aws-deploy) | ECS Fargate, RDS and keyless deploys: Terraform | [Demo](https://csjony.github.io/aws-deploy/) |
-| [Self-hosting stack](https://github.com/csjony/self-hosting-stack) | Proxmox, Nginx, Cloudflare, Ansible | [Demo](https://csjony.github.io/self-hosting-stack/) |
+| [SEO audit CLI](https://github.com/csjony/seo-audit-cli) | Site audits with a health score and a shareable HTML report: Python | [Demo](https://csjony.github.io/seo-audit-cli/) |
+| [Video pipeline](https://github.com/csjony/video-assembly-pipeline) | Videos from a JSON storyboard, with transitions, chapters and a vertical cut: FFmpeg | [Demo](https://csjony.github.io/video-assembly-pipeline/) |
+| [AWS deploy](https://github.com/csjony/aws-deploy) | ECS Fargate, RDS, autoscaling and keyless deploys, tested and security-scanned: Terraform | [Demo](https://csjony.github.io/aws-deploy/) |
+| [Self-hosting stack](https://github.com/csjony/self-hosting-stack) | Servers hardened by Ansible, audited in CI, TLS graded A+: Proxmox, Nginx, Cloudflare | [Demo](https://csjony.github.io/self-hosting-stack/) |
 
 ## What I work with
 
@@ -60,8 +60,8 @@ Every project below has a demo page built by its own CI from a real run: screens
 | Front end | React, Next.js, Tailwind CSS, Vite, WordPress |
 | Backend | Node.js, Express, FastAPI, Django, Gin, Laravel, REST APIs |
 | Data | PostgreSQL, MySQL, MongoDB, SQLite, Convex, ChromaDB |
-| Cloud and infrastructure | AWS, Linux, Docker, Docker Compose, Nginx, Cloudflare, Proxmox VE |
-| Auth and security | OAuth, OIDC, SSO, Clerk, JWT, OWASP practices, AES-256-GCM |
+| Cloud and infrastructure | AWS, Terraform, Ansible, Linux, Docker, Docker Compose, Nginx, Cloudflare, Proxmox VE |
+| Auth and security | OAuth, OIDC, SSO, Clerk, JWT, OWASP practices, AES-256-GCM, server hardening, vulnerability scanning (Checkov, Trivy, Lynis, testssl.sh) |
 | Blockchain | XRP Ledger (XRPL), explorers, crypto exchange products |
 | AI and automation | LLM integration, RAG, LiteLLM, OpenRouter, n8n, Claude Code, Cursor |
 | Observability and tooling | Git, GitHub Actions, Sentry, Datadog |
