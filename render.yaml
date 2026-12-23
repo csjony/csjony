@@ -160,6 +160,19 @@ services:
       - key: BILLING_API_KEY
         generateValue: true
 
-# Stockroom (gin-inventory-api) can join later with a free MongoDB Atlas cluster:
-# runtime docker, repo csjony/gin-inventory-api, healthCheckPath /healthz,
-# env INVENTORY_DEMO=true, MONGO_URI (sync: false), FIELD_ENCRYPTION_KEY (generateValue).
+  # Stockroom keeps its data in a free MongoDB Atlas cluster (Frankfurt).
+  - type: web
+    name: stockroom-demo
+    runtime: docker
+    repo: https://github.com/csjony/gin-inventory-api
+    branch: main
+    plan: free
+    region: frankfurt
+    healthCheckPath: /healthz
+    envVars:
+      - key: INVENTORY_DEMO
+        value: "true"
+      - key: MONGO_URI
+        sync: false
+      - key: FIELD_ENCRYPTION_KEY
+        generateValue: true
