@@ -1,56 +1,106 @@
 # Hi, I'm Md. Jamshedul Hoque (Jony) 👋
 
-**Full-stack developer and technology product builder.** I've been building for the web since 2018, and I take products from idea to production: front end, backend, database, servers and automation.
-
-I work across languages and stacks and pick whatever fits the problem. I use AI coding agents every day to move faster, and I review and own every line that ships.
+**Full-stack developer and technology product builder.** I've been building for the web since 2018, and I take products from idea to production: front end, backend, database, servers and automation. I use AI coding agents every day to move faster, and I review and own every line that ships.
 
 📄 **[Download my CV](Md-Jamshedul-Hoque-CV.pdf)** · 💼 [LinkedIn](https://www.linkedin.com/in/mdjamshedulhoque) · 🌐 [jamshedul.com](https://jamshedul.com) · ✉️ csjony1@gmail.com
 
-🌍 Open to **remote roles worldwide** in full-stack and backend development, blockchain and AI automation.
+🌍 Open to **remote roles worldwide** in full-stack and backend development, DevOps, blockchain and AI automation.
 
 ---
 
-## Featured projects
+## Start here
 
-### [LendLoop](https://github.com/csjony/lendloop) · [demo](https://csjony.github.io/lendloop/)
-A neighbourhood tool-lending app. People list tools, request them for a date range, and get notified and reminded by n8n workflows.
-**Next.js (App Router) · TypeScript · Clerk · Convex · n8n**
-Role-based access enforced on the server, HMAC-signed webhooks in both directions, idempotent write-backs, retries with an error workflow, and tests for every access rule.
+Each project has a demo built by its own CI from a real run, and a short guide for reviewers in its README pointing at the code worth reading. Projects with a **Live** link run on free servers that sleep when idle, so the first visit can take about a minute.
 
-### [Expense API](https://github.com/csjony/expense-api) · [demo](https://csjony.github.io/expense-api/) · [live app](https://spendwise-demo-4cq2.onrender.com/)
-A REST API for expenses, monthly budgets and spending reports.
-**Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Docker**
-JWT auth with Argon2 hashing, money stored as `NUMERIC`, reports in SQL (`GROUP BY`, `generate_series`), upserts, and pytest against a real Postgres database in CI.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/csjony/go-ledger"><img src="assets/go-ledger.jpg" alt="Ledger console"></a>
+<b><a href="https://github.com/csjony/go-ledger">Ledger</a></b> · Go, PostgreSQL<br>
+A payments ledger: exactly-once transfers under concurrency, refunds, signed webhooks and bank reconciliation.<br>
+<a href="https://ledger-demo-hk31.onrender.com/">Live</a> · <a href="https://csjony.github.io/go-ledger/">Demo</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/csjony/expense-api"><img src="assets/expense-api.jpg" alt="Spendwise overview"></a>
+<b><a href="https://github.com/csjony/expense-api">Spendwise</a></b> · Python, FastAPI, PostgreSQL<br>
+Household money tracking: budgets that warn early, recurring bills, bank CSV import, roles and an audit log.<br>
+<a href="https://spendwise-demo-4cq2.onrender.com/">Live</a> · <a href="https://csjony.github.io/expense-api/">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/csjony/laravel-billing"><img src="assets/laravel-billing.jpg" alt="Billing portal overview"></a>
+<b><a href="https://github.com/csjony/laravel-billing">Billing portal</a></b> · PHP, Laravel, Stripe<br>
+Subscription billing: proration, per-seat plans, invoices with tax, failed-payment retries and MRR.<br>
+<a href="https://billing-demo-65fx.onrender.com/">Live</a> · <a href="https://csjony.github.io/laravel-billing/">Demo</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/csjony/auth-server"><img src="assets/auth-server.jpg" alt="Auth server admin console"></a>
+<b><a href="https://github.com/csjony/auth-server">Auth server</a></b> · TypeScript, NestJS<br>
+OAuth 2.1 and OpenID Connect: PKCE, MFA with recovery codes, consent and refresh token reuse detection.<br>
+<a href="https://auth-server-demo.onrender.com/">Live</a> · <a href="https://csjony.github.io/auth-server/">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/csjony/ai-support-assistant"><img src="assets/ai-support-assistant.jpg" alt="AI support assistant guardrails"></a>
+<b><a href="https://github.com/csjony/ai-support-assistant">AI support assistant</a></b> · Claude API, Next.js<br>
+A support chat with real guardrails: PII redaction, injection checks, rate limits and a daily spending cap.<br>
+<a href="https://csjony.github.io/ai-support-assistant/">Try the guardrails</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/csjony/aws-deploy"><img src="assets/aws-deploy.jpg" alt="AWS deploy architecture page"></a>
+<b><a href="https://github.com/csjony/aws-deploy">AWS deploy</a></b> · Terraform, ECS Fargate, RDS<br>
+Production AWS with keyless deploys, 9 terraform tests and 190 security checks passing on every push.<br>
+<a href="https://csjony.github.io/aws-deploy/">Architecture page</a>
+</td>
+</tr>
+</table>
 
-## See them run
+## All projects, by area
 
-Every project below has a demo page built by its own CI from a real run: screenshots of the running app, real command output or the checked infrastructure. Nine also run live on free servers that sleep when idle, so the first visit can take about a minute.
+**Backend and APIs**
 
-| Project | What it is | |
-| --- | --- | --- |
-| [LendLoop](https://github.com/csjony/lendloop) | Neighbourhood tool lending: Next.js, Convex, Clerk, n8n | [Demo](https://csjony.github.io/lendloop/) |
-| [Spendwise](https://github.com/csjony/expense-api) | Expenses and budgets: FastAPI, PostgreSQL | [Demo](https://csjony.github.io/expense-api/) · [Live app](https://spendwise-demo-4cq2.onrender.com/) |
-| [Bookable](https://github.com/csjony/bookable) | Room and desk booking with no double bookings: Symfony, PostgreSQL | [Demo](https://csjony.github.io/bookable/) · [Live app](https://bookable-demo.onrender.com/) |
-| [Billing portal](https://github.com/csjony/laravel-billing) | Subscriptions, proration and invoices: Laravel, PostgreSQL | [Demo](https://csjony.github.io/laravel-billing/) · [Live app](https://billing-demo-65fx.onrender.com/) |
-| [Ledger](https://github.com/csjony/go-ledger) | Double-entry money transfers: Go, PostgreSQL | [Demo](https://csjony.github.io/go-ledger/) · [Live app](https://ledger-demo-hk31.onrender.com/) |
-| [Stockroom](https://github.com/csjony/gin-inventory-api) | Inventory and orders: Go, Gin, MongoDB | [Demo](https://csjony.github.io/gin-inventory-api/) · [Live app](https://stockroom-demo-9arw.onrender.com/) |
-| [Auth server](https://github.com/csjony/auth-server) | OAuth 2.0 and OpenID Connect with PKCE and MFA: NestJS | [Demo](https://csjony.github.io/auth-server/) · [Live app](https://auth-server-demo.onrender.com/demo/) |
-| [Helpdesk](https://github.com/csjony/django-helpdesk) | Support tickets: Django, MySQL | [Demo](https://csjony.github.io/django-helpdesk/) · [Live app](https://helpdesk-demo-eykj.onrender.com/) |
-| [Fieldbook](https://github.com/csjony/fieldbook) | Field service scheduling: Vue 3, GraphQL, Temporal, Elasticsearch | [Demo](https://csjony.github.io/fieldbook/) |
-| [Rosterly](https://github.com/csjony/rosterly) | Shift and leave planning: Spring Boot, Angular | [Demo](https://csjony.github.io/rosterly/) · [Live app](https://rosterly-demo.onrender.com/) |
-| [LivePoll](https://github.com/csjony/livepoll) | Live audience polls: Elixir, Phoenix LiveView | [Demo](https://csjony.github.io/livepoll/) · [Live app](https://livepoll-demo.onrender.com/) |
-| [Event RSVP](https://github.com/csjony/wp-event-rsvp) | WordPress plugin, runs in the browser with WordPress Playground | [Demo](https://csjony.github.io/wp-event-rsvp/) |
-| [Document search](https://github.com/csjony/semantic-search-express) | Document library with cited answers: Express, ChromaDB; search it in your browser | [Demo](https://csjony.github.io/semantic-search-express/) |
-| [Docwise](https://github.com/csjony/docwise) | Cited answers from team docs: LangGraph, LlamaIndex, RAGAS | [Demo](https://csjony.github.io/docwise/) |
-| [AI support assistant](https://github.com/csjony/ai-support-assistant) | Claude support chat with redaction and a spending cap; try its guardrails live | [Demo](https://csjony.github.io/ai-support-assistant/) |
-| [Tunewright](https://github.com/csjony/tunewright) | Ticket classifier from raw data to a served model: Spark, LoRA | [Demo](https://csjony.github.io/tunewright/) |
-| [Tallybox](https://github.com/csjony/tallybox) | Receipt photos to expense records: Lambda, DynamoDB, Bedrock | [Demo](https://csjony.github.io/tallybox/) |
-| [Pulsewire](https://github.com/csjony/pulsewire) | Event ingestion: gRPC, Kafka, ClickHouse, Kubernetes | [Demo](https://csjony.github.io/pulsewire/) |
-| [Logsift](https://github.com/csjony/logsift) | Log search on the command line: Rust | [Demo](https://csjony.github.io/logsift/) |
-| [SEO audit CLI](https://github.com/csjony/seo-audit-cli) | Site audits with a health score and a shareable HTML report: Python | [Demo](https://csjony.github.io/seo-audit-cli/) |
-| [Video pipeline](https://github.com/csjony/video-assembly-pipeline) | Videos from a JSON storyboard, with transitions, chapters and a vertical cut: FFmpeg | [Demo](https://csjony.github.io/video-assembly-pipeline/) |
-| [AWS deploy](https://github.com/csjony/aws-deploy) | ECS Fargate, RDS, autoscaling and keyless deploys, tested and security-scanned: Terraform | [Demo](https://csjony.github.io/aws-deploy/) |
-| [Self-hosting stack](https://github.com/csjony/self-hosting-stack) | Servers hardened by Ansible, audited in CI, TLS graded A+: Proxmox, Nginx, Cloudflare | [Demo](https://csjony.github.io/self-hosting-stack/) |
+| Project | What it is | Stack | |
+| --- | --- | --- | --- |
+| [Ledger](https://github.com/csjony/go-ledger) | Payments ledger with an operator console | Go, PostgreSQL, Prometheus | [Live](https://ledger-demo-hk31.onrender.com/) · [Demo](https://csjony.github.io/go-ledger/) |
+| [Stockroom](https://github.com/csjony/gin-inventory-api) | Inventory and orders that never oversell | Go, Gin, MongoDB | [Live](https://stockroom-demo-9arw.onrender.com/) · [Demo](https://csjony.github.io/gin-inventory-api/) |
+| [Billing portal](https://github.com/csjony/laravel-billing) | Subscriptions, proration, dunning and MRR | Laravel, PostgreSQL, Stripe | [Live](https://billing-demo-65fx.onrender.com/) · [Demo](https://csjony.github.io/laravel-billing/) |
+| [Auth server](https://github.com/csjony/auth-server) | OAuth 2.1 and OpenID Connect with MFA | NestJS, Prisma, PostgreSQL | [Live](https://auth-server-demo.onrender.com/) · [Demo](https://csjony.github.io/auth-server/) |
+| [Pulsewire](https://github.com/csjony/pulsewire) | Event ingestion, every event counted once | Go, gRPC, Kafka, ClickHouse, Kubernetes | [Demo](https://csjony.github.io/pulsewire/) |
+
+**Full-stack web apps**
+
+| Project | What it is | Stack | |
+| --- | --- | --- | --- |
+| [Spendwise](https://github.com/csjony/expense-api) | Household money, budgets and insights | FastAPI, PostgreSQL | [Live](https://spendwise-demo-4cq2.onrender.com/) · [Demo](https://csjony.github.io/expense-api/) |
+| [Helpdesk](https://github.com/csjony/django-helpdesk) | Support desk with SLA clocks | Django, MySQL | [Live](https://helpdesk-demo-eykj.onrender.com/) · [Demo](https://csjony.github.io/django-helpdesk/) |
+| [Bookable](https://github.com/csjony/bookable) | Room and desk booking, no double bookings | Symfony, PostgreSQL | [Live](https://bookable-demo.onrender.com/) · [Demo](https://csjony.github.io/bookable/) |
+| [Rosterly](https://github.com/csjony/rosterly) | Shift and leave planning | Spring Boot, Angular, Azure | [Live](https://rosterly-demo.onrender.com/) · [Demo](https://csjony.github.io/rosterly/) |
+| [Fieldbook](https://github.com/csjony/fieldbook) | Field service scheduling | Vue 3, GraphQL, Temporal, PostgreSQL RLS | [Try it](https://csjony.github.io/fieldbook/) |
+| [Livepoll](https://github.com/csjony/livepoll) | Live polls, word clouds and Q&A | Elixir, Phoenix LiveView | [Live](https://livepoll-demo.onrender.com/) · [Demo](https://csjony.github.io/livepoll/) |
+| [LendLoop](https://github.com/csjony/lendloop) | Neighbourhood tool lending | Next.js, Convex, Clerk, n8n | [Demo](https://csjony.github.io/lendloop/) |
+| [Event RSVP](https://github.com/csjony/wp-event-rsvp) | WordPress plugin with a waiting list | PHP, WordPress | [Try it](https://csjony.github.io/wp-event-rsvp/) |
+
+**AI and data**
+
+| Project | What it is | Stack | |
+| --- | --- | --- | --- |
+| [AI support assistant](https://github.com/csjony/ai-support-assistant) | Support chat with guardrails and a spending cap | Claude API, Next.js | [Try it](https://csjony.github.io/ai-support-assistant/) |
+| [Docwise](https://github.com/csjony/docwise) | Cited answers from team docs, with evals | LangGraph, LlamaIndex, RAGAS, Cloud Run | [Try it](https://csjony.github.io/docwise/) |
+| [Document search](https://github.com/csjony/semantic-search-express) | Search by meaning, answers with sources | Express, ChromaDB, RAG | [Try it](https://csjony.github.io/semantic-search-express/) |
+| [Tunewright](https://github.com/csjony/tunewright) | Ticket classifier from raw data to an API | Spark, LoRA, Flask, ONNX | [Try it](https://csjony.github.io/tunewright/) |
+| [Tallybox](https://github.com/csjony/tallybox) | Receipt photos to expense records | AWS Lambda, DynamoDB, Bedrock | [Demo](https://csjony.github.io/tallybox/) |
+
+**Cloud, DevOps and tools**
+
+| Project | What it is | Stack | |
+| --- | --- | --- | --- |
+| [AWS deploy](https://github.com/csjony/aws-deploy) | Production AWS, tested and security-scanned | Terraform, ECS Fargate, RDS | [Demo](https://csjony.github.io/aws-deploy/) |
+| [Self-hosting stack](https://github.com/csjony/self-hosting-stack) | Servers hardened and audited in CI, TLS A+ | Ansible, Terraform, Proxmox, Nginx | [Demo](https://csjony.github.io/self-hosting-stack/) |
+| [Logsift](https://github.com/csjony/logsift) | Log search and summaries | Rust, WebAssembly | [Try it](https://csjony.github.io/logsift/) |
+| [SEO audit CLI](https://github.com/csjony/seo-audit-cli) | Site audits with an HTML report | Python | [Demo](https://csjony.github.io/seo-audit-cli/) |
+| [Video pipeline](https://github.com/csjony/video-assembly-pipeline) | Videos from a JSON storyboard | Python, FFmpeg | [Demo](https://csjony.github.io/video-assembly-pipeline/) |
 
 ## What I work with
 
