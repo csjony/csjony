@@ -24,7 +24,7 @@ JWT auth with Argon2 hashing, money stored as `NUMERIC`, reports in SQL (`GROUP 
 
 ## See them run
 
-Every project below has a demo page built by its own CI from a real run: screenshots of the running app, real command output or the checked infrastructure. Eight also run live on free servers that sleep when idle, so the first visit can take about a minute.
+Every project below has a demo page built by its own CI from a real run: screenshots of the running app, real command output or the checked infrastructure. Nine also run live on free servers that sleep when idle, so the first visit can take about a minute.
 
 | Project | What it is | |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ Every project below has a demo page built by its own CI from a real run: screens
 | [Bookable](https://github.com/csjony/bookable) | Room and desk booking with no double bookings: Symfony, PostgreSQL | [Demo](https://csjony.github.io/bookable/) · [Live app](https://bookable-demo.onrender.com/) |
 | [Billing portal](https://github.com/csjony/laravel-billing) | Subscriptions, proration and invoices: Laravel, PostgreSQL | [Demo](https://csjony.github.io/laravel-billing/) · [Live app](https://billing-demo-65fx.onrender.com/) |
 | [Ledger](https://github.com/csjony/go-ledger) | Double-entry money transfers: Go, PostgreSQL | [Demo](https://csjony.github.io/go-ledger/) · [Live app](https://ledger-demo-hk31.onrender.com/) |
-| [Stockroom](https://github.com/csjony/gin-inventory-api) | Inventory and orders: Go, Gin, MongoDB | [Demo](https://csjony.github.io/gin-inventory-api/) |
+| [Stockroom](https://github.com/csjony/gin-inventory-api) | Inventory and orders: Go, Gin, MongoDB | [Demo](https://csjony.github.io/gin-inventory-api/) · [Live app](https://stockroom-demo-9arw.onrender.com/) |
 | [Auth server](https://github.com/csjony/auth-server) | OAuth 2.0 and OpenID Connect with PKCE and MFA: NestJS | [Demo](https://csjony.github.io/auth-server/) · [Live app](https://auth-server-demo.onrender.com/demo/) |
 | [Helpdesk](https://github.com/csjony/django-helpdesk) | Support tickets: Django, MySQL | [Demo](https://csjony.github.io/django-helpdesk/) · [Live app](https://helpdesk-demo-eykj.onrender.com/) |
 | [Fieldbook](https://github.com/csjony/fieldbook) | Field service scheduling: Vue 3, GraphQL, Temporal, Elasticsearch | [Demo](https://csjony.github.io/fieldbook/) |
