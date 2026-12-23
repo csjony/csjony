@@ -17,28 +17,28 @@ A neighbourhood tool-lending app. People list tools, request them for a date ran
 **Next.js (App Router) · TypeScript · Clerk · Convex · n8n**
 Role-based access enforced on the server, HMAC-signed webhooks in both directions, idempotent write-backs, retries with an error workflow, and tests for every access rule.
 
-### [Expense API](https://github.com/csjony/expense-api) · [demo](https://csjony.github.io/expense-api/)
+### [Expense API](https://github.com/csjony/expense-api) · [demo](https://csjony.github.io/expense-api/) · [live app](https://spendwise-demo-4cq2.onrender.com/)
 A REST API for expenses, monthly budgets and spending reports.
 **Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Docker**
 JWT auth with Argon2 hashing, money stored as `NUMERIC`, reports in SQL (`GROUP BY`, `generate_series`), upserts, and pytest against a real Postgres database in CI.
 
 ## See them run
 
-Every project below has a demo page built by its own CI from a real run: screenshots of the running app, real command output or the checked infrastructure.
+Every project below has a demo page built by its own CI from a real run: screenshots of the running app, real command output or the checked infrastructure. Eight also run live on free servers that sleep when idle, so the first visit can take about a minute.
 
 | Project | What it is | |
 | --- | --- | --- |
 | [LendLoop](https://github.com/csjony/lendloop) | Neighbourhood tool lending: Next.js, Convex, Clerk, n8n | [Demo](https://csjony.github.io/lendloop/) |
-| [Spendwise](https://github.com/csjony/expense-api) | Expenses and budgets: FastAPI, PostgreSQL | [Demo](https://csjony.github.io/expense-api/) |
-| [Bookable](https://github.com/csjony/bookable) | Room and desk booking with no double bookings: Symfony, PostgreSQL | [Demo](https://csjony.github.io/bookable/) |
-| [Billing portal](https://github.com/csjony/laravel-billing) | Subscriptions, proration and invoices: Laravel, PostgreSQL | [Demo](https://csjony.github.io/laravel-billing/) |
-| [Ledger](https://github.com/csjony/go-ledger) | Double-entry money transfers: Go, PostgreSQL | [Demo](https://csjony.github.io/go-ledger/) |
+| [Spendwise](https://github.com/csjony/expense-api) | Expenses and budgets: FastAPI, PostgreSQL | [Demo](https://csjony.github.io/expense-api/) · [Live app](https://spendwise-demo-4cq2.onrender.com/) |
+| [Bookable](https://github.com/csjony/bookable) | Room and desk booking with no double bookings: Symfony, PostgreSQL | [Demo](https://csjony.github.io/bookable/) · [Live app](https://bookable-demo.onrender.com/) |
+| [Billing portal](https://github.com/csjony/laravel-billing) | Subscriptions, proration and invoices: Laravel, PostgreSQL | [Demo](https://csjony.github.io/laravel-billing/) · [Live app](https://billing-demo-65fx.onrender.com/) |
+| [Ledger](https://github.com/csjony/go-ledger) | Double-entry money transfers: Go, PostgreSQL | [Demo](https://csjony.github.io/go-ledger/) · [Live app](https://ledger-demo-hk31.onrender.com/) |
 | [Stockroom](https://github.com/csjony/gin-inventory-api) | Inventory and orders: Go, Gin, MongoDB | [Demo](https://csjony.github.io/gin-inventory-api/) |
-| [Auth server](https://github.com/csjony/auth-server) | OAuth 2.0 and OpenID Connect with PKCE and MFA: NestJS | [Demo](https://csjony.github.io/auth-server/) |
-| [Helpdesk](https://github.com/csjony/django-helpdesk) | Support tickets: Django, MySQL | [Demo](https://csjony.github.io/django-helpdesk/) |
+| [Auth server](https://github.com/csjony/auth-server) | OAuth 2.0 and OpenID Connect with PKCE and MFA: NestJS | [Demo](https://csjony.github.io/auth-server/) · [Live app](https://auth-server-demo.onrender.com/demo/) |
+| [Helpdesk](https://github.com/csjony/django-helpdesk) | Support tickets: Django, MySQL | [Demo](https://csjony.github.io/django-helpdesk/) · [Live app](https://helpdesk-demo-eykj.onrender.com/) |
 | [Fieldbook](https://github.com/csjony/fieldbook) | Field service scheduling: Vue 3, GraphQL, Temporal, Elasticsearch | [Demo](https://csjony.github.io/fieldbook/) |
-| [Rosterly](https://github.com/csjony/rosterly) | Shift and leave planning: Spring Boot, Angular | [Demo](https://csjony.github.io/rosterly/) |
-| [LivePoll](https://github.com/csjony/livepoll) | Live audience polls: Elixir, Phoenix LiveView | [Demo](https://csjony.github.io/livepoll/) |
+| [Rosterly](https://github.com/csjony/rosterly) | Shift and leave planning: Spring Boot, Angular | [Demo](https://csjony.github.io/rosterly/) · [Live app](https://rosterly-demo.onrender.com/) |
+| [LivePoll](https://github.com/csjony/livepoll) | Live audience polls: Elixir, Phoenix LiveView | [Demo](https://csjony.github.io/livepoll/) · [Live app](https://livepoll-demo.onrender.com/) |
 | [Event RSVP](https://github.com/csjony/wp-event-rsvp) | WordPress plugin, runs in the browser with WordPress Playground | [Demo](https://csjony.github.io/wp-event-rsvp/) |
 | [Document search](https://github.com/csjony/semantic-search-express) | Search by meaning: Express, ChromaDB | [Demo](https://csjony.github.io/semantic-search-express/) |
 | [Docwise](https://github.com/csjony/docwise) | Cited answers from team docs: LangGraph, LlamaIndex, RAGAS | [Demo](https://csjony.github.io/docwise/) |
