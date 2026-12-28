@@ -68,6 +68,7 @@ Production AWS with keyless deploys, 9 terraform tests and 190 security checks p
 | [Billing portal](https://github.com/csjony/laravel-billing) | Subscriptions, proration, dunning and MRR | Laravel, PostgreSQL, Stripe | [Live](https://billing-demo-65fx.onrender.com/) · [Demo](https://csjony.github.io/laravel-billing/) |
 | [Auth server](https://github.com/csjony/auth-server) | OAuth 2.1 and OpenID Connect with MFA | NestJS, Prisma, PostgreSQL | [Live](https://auth-server-demo.onrender.com/) · [Demo](https://csjony.github.io/auth-server/) |
 | [Pulsewire](https://github.com/csjony/pulsewire) | Event ingestion, every event counted once | Go, gRPC, Kafka, ClickHouse, Kubernetes | [Demo](https://csjony.github.io/pulsewire/) |
+| [Riskdesk](https://github.com/csjony/riskdesk) | Fraud and AML review with reasons and an audit trail | TypeScript, Fastify, PostgreSQL, OpenTelemetry | [Demo](https://csjony.github.io/riskdesk/) |
 
 **Full-stack web apps**
 
@@ -81,6 +82,8 @@ Production AWS with keyless deploys, 9 terraform tests and 190 security checks p
 | [Livepoll](https://github.com/csjony/livepoll) | Live polls, word clouds and Q&A | Elixir, Phoenix LiveView | [Live](https://livepoll-demo.onrender.com/) · [Demo](https://csjony.github.io/livepoll/) |
 | [LendLoop](https://github.com/csjony/lendloop) | Neighbourhood tool lending | Next.js, Convex, Clerk, n8n | [Demo](https://csjony.github.io/lendloop/) |
 | [Event RSVP](https://github.com/csjony/wp-event-rsvp) | WordPress plugin with a waiting list | PHP, WordPress | [Try it](https://csjony.github.io/wp-event-rsvp/) |
+| [Waitwell](https://github.com/csjony/waitwell) | Live walk-in waitlist, staff board and phone widget | NestJS, tRPC, Nuxt, Svelte, PostgreSQL | [Try it](https://csjony.github.io/waitwell/demo/) |
+| [Wayfind](https://github.com/csjony/wayfind) | What's open within a walk, on a map | Supabase, PostGIS, Next.js, Vercel | [Try it](https://csjony.github.io/wayfind/) |
 
 **AI and data**
 
@@ -91,6 +94,8 @@ Production AWS with keyless deploys, 9 terraform tests and 190 security checks p
 | [Document search](https://github.com/csjony/semantic-search-express) | Search by meaning, answers with sources | Express, ChromaDB, RAG | [Try it](https://csjony.github.io/semantic-search-express/) |
 | [Tunewright](https://github.com/csjony/tunewright) | Ticket classifier from raw data to an API | Spark, LoRA, Flask, ONNX | [Try it](https://csjony.github.io/tunewright/) |
 | [Tallybox](https://github.com/csjony/tallybox) | Receipt photos to expense records | AWS Lambda, DynamoDB, Bedrock | [Demo](https://csjony.github.io/tallybox/) |
+| [Kitebase](https://github.com/csjony/kitebase) | MCP server: team docs for AI assistants, with evals in CI | MCP, pgvector, PostgreSQL, Python | [Try it](https://csjony.github.io/kitebase/) |
+| [Etaline](https://github.com/csjony/etaline) | Delivery-time model shipped behind a gate and SLOs | MLflow, int8 ONNX, BigQuery, Pulumi, GCP | [Try it](https://csjony.github.io/etaline/) |
 
 **Cloud, DevOps and tools**
 
@@ -98,6 +103,8 @@ Production AWS with keyless deploys, 9 terraform tests and 190 security checks p
 | --- | --- | --- | --- |
 | [AWS deploy](https://github.com/csjony/aws-deploy) | Production AWS, tested and security-scanned | Terraform, ECS Fargate, RDS | [Demo](https://csjony.github.io/aws-deploy/) |
 | [Self-hosting stack](https://github.com/csjony/self-hosting-stack) | Servers hardened and audited in CI, TLS A+ | Ansible, Terraform, Proxmox, Nginx | [Demo](https://csjony.github.io/self-hosting-stack/) |
+| [Patchwatch](https://github.com/csjony/patchwatch) | Security review for AI-written code, as a PR gate | Python, Semgrep, FastAPI, OIDC, SARIF | [Demo](https://csjony.github.io/patchwatch/) |
+| [Vaultline](https://github.com/csjony/vaultline) | Lending pool and Solana vault, fuzz and invariant tested | Solidity, Hardhat, Chainlink, Solana, Rust | [Demo](https://csjony.github.io/vaultline/) |
 | [Logsift](https://github.com/csjony/logsift) | Log search and summaries | Rust, WebAssembly | [Try it](https://csjony.github.io/logsift/) |
 | [SEO audit CLI](https://github.com/csjony/seo-audit-cli) | Site audits with an HTML report | Python | [Demo](https://csjony.github.io/seo-audit-cli/) |
 | [Video pipeline](https://github.com/csjony/video-assembly-pipeline) | Videos from a JSON storyboard | Python, FFmpeg | [Demo](https://csjony.github.io/video-assembly-pipeline/) |
