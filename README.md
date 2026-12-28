@@ -119,7 +119,7 @@ Production AWS with keyless deploys, 9 terraform tests and 190 security checks p
 | Data | PostgreSQL, MySQL, MongoDB, SQLite, Convex, ChromaDB |
 | Cloud and infrastructure | AWS, Terraform, Ansible, Linux, Docker, Docker Compose, Nginx, Cloudflare, Proxmox VE |
 | Auth and security | OAuth, OIDC, SSO, Clerk, JWT, OWASP practices, AES-256-GCM, server hardening, vulnerability scanning (Checkov, Trivy, Lynis, testssl.sh) |
-| Blockchain | XRP Ledger (XRPL), explorers, crypto exchange products |
+| Blockchain | XRP Ledger (XRPL), Solidity, Solana, crypto payments |
 | AI and automation | LLM integration, RAG, LiteLLM, OpenRouter, n8n, Claude Code, Cursor |
 | Observability and tooling | Git, GitHub Actions, Sentry, Datadog |
 
@@ -127,8 +127,6 @@ Production AWS with keyless deploys, 9 terraform tests and 190 security checks p
 
 Most of my client and product work lives in private repositories. Highlights:
 
-- An **XRP Ledger blockchain explorer**: Go backend, PostgreSQL ledger history, Next.js front end, running on Linux with Docker Compose, Nginx and Cloudflare.
-- A **no-account crypto exchange** product: product decisions, technical SEO and AI-search optimisation.
 - A **technical SEO audit tool** in PHP with a REST API, a multi-provider AI layer and encrypted API keys.
 - An **AI assistant with long-term memory**: React and Node.js, ChromaDB vector memory and an LLM fallback chain.
 
