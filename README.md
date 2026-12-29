@@ -1,74 +1,87 @@
-# Hi, I'm Md. Jamshedul Hoque (Jony) 👋
+# Md. Jamshedul Hoque (Jony)
 
-**Full-stack developer and technology product builder.** I've been building for the web since 2018, and I take products from idea to production: front end, backend, database, servers and automation. I use AI coding agents every day to move faster, and I review and own every line that ships.
+**Linux and server engineer: VPS, security, crypto and payments.** I set up, secure and run Linux servers for clients and for my own products: key-only SSH, firewalls, fail2ban, automatic updates and backups, and the backend, payments and wallets that run on them. I've been building for the web since 2018.
 
 📄 **[Download my CV](Md-Jamshedul-Hoque-CV.pdf)** · 💼 [LinkedIn](https://www.linkedin.com/in/mdjamshedulhoque) · 🌐 [jamshedul.com](https://jamshedul.com) · ✉️ csjony1@gmail.com
 
-🌍 Open to **remote roles worldwide** in full-stack and backend development, DevOps, blockchain and AI automation.
+🌍 Open to **remote roles worldwide** in Linux and server engineering, security, crypto and payment platforms, backend development and DevOps.
 
 ---
 
-## Start here
+## Start here: five projects
 
-Each project has a demo built by its own CI from a real run, and a short guide for reviewers in its README pointing at the code worth reading. Projects with a **Live** link run on free servers that sleep when idle, so the first visit can take about a minute.
+Each one proves its claims in its own CI: a real run, recorded and published as the demo. The README of each has a short guide for reviewers pointing at the code worth reading.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/csjony/go-ledger"><img src="assets/go-ledger.jpg" alt="Ledger console"></a>
-<b><a href="https://github.com/csjony/go-ledger">Ledger</a></b> · Go, PostgreSQL<br>
+<a href="https://csjony.github.io/self-hosting-stack/"><img src="assets/self-hosting-stack.jpg" alt="Self-hosting stack: the results of a fresh server run, A+ TLS, Lynis 61 to 86, an SSH attacker banned, a backup restored"></a>
+<b><a href="https://github.com/csjony/self-hosting-stack">Self-hosting stack</a></b> · Ansible, Terraform, Nginx, Ubuntu<br>
+A fresh Ubuntu server per push, hardened by Ansible, attacked over SSH, backed up, wiped and restored, and TLS-scanned to A+. Each control shows its proof.<br>
+<a href="https://csjony.github.io/self-hosting-stack/">Evidence page</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://csjony.github.io/patchwatch/"><img src="assets/patchwatch.jpg" alt="Patchwatch: findings with filters, a file tree and the flagged code"></a>
+<b><a href="https://github.com/csjony/patchwatch">Patchwatch</a></b> · Python, Semgrep, FastAPI, OIDC<br>
+Security review for AI-written code: SQL injection, secrets, invented packages and vulnerable dependencies, tracked to a fix and enforced as a pull request gate.<br>
+<a href="https://csjony.github.io/patchwatch/">Dashboard demo</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://csjony.github.io/riskdesk/"><img src="assets/riskdesk.jpg" alt="Riskdesk: the alert queue with the selected alert's evidence beside the list"></a>
+<b><a href="https://github.com/csjony/riskdesk">Riskdesk</a></b> · TypeScript, Fastify, PostgreSQL, OpenTelemetry<br>
+Fraud and AML review: rules that explain each alert, cases with a second-person sign-off, sanctions screening and a tamper-evident audit log.<br>
+<a href="https://csjony.github.io/riskdesk/">Console demo</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://csjony.github.io/go-ledger/"><img src="assets/go-ledger.jpg" alt="Ledger: the operator console with transfer volume and recent transfers"></a>
+<b><a href="https://github.com/csjony/go-ledger">Ledger</a></b> · Go, PostgreSQL, Prometheus<br>
 A payments ledger: exactly-once transfers under concurrency, refunds, signed webhooks and bank reconciliation.<br>
 <a href="https://ledger-demo-hk31.onrender.com/">Live</a> · <a href="https://csjony.github.io/go-ledger/">Demo</a>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/csjony/expense-api"><img src="assets/expense-api.jpg" alt="Spendwise overview"></a>
-<b><a href="https://github.com/csjony/expense-api">Spendwise</a></b> · Python, FastAPI, PostgreSQL<br>
-Household money tracking: budgets that warn early, recurring bills, bank CSV import, roles and an audit log.<br>
-<a href="https://spendwise-demo-4cq2.onrender.com/">Live</a> · <a href="https://csjony.github.io/expense-api/">Demo</a>
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/csjony/laravel-billing"><img src="assets/laravel-billing.jpg" alt="Billing portal overview"></a>
-<b><a href="https://github.com/csjony/laravel-billing">Billing portal</a></b> · PHP, Laravel, Stripe<br>
-Subscription billing: proration, per-seat plans, invoices with tax, failed-payment retries and MRR.<br>
-<a href="https://billing-demo-65fx.onrender.com/">Live</a> · <a href="https://csjony.github.io/laravel-billing/">Demo</a>
+<a href="https://csjony.github.io/vaultline/"><img src="assets/vaultline.jpg" alt="Vaultline: the market replay with the ether price, the oracle's source and liquidations"></a>
+<b><a href="https://github.com/csjony/vaultline">Vaultline</a></b> · Solidity, Hardhat, Chainlink, Solana, Rust<br>
+A lending pool with an oracle that refuses to guess, fuzz and invariant tested, replayed over 120 days of a made-up market; plus a Solana program.<br>
+<a href="https://csjony.github.io/vaultline/">Market replay</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/csjony/auth-server"><img src="assets/auth-server.jpg" alt="Auth server admin console"></a>
-<b><a href="https://github.com/csjony/auth-server">Auth server</a></b> · TypeScript, NestJS<br>
-OAuth 2.1 and OpenID Connect: PKCE, MFA with recovery codes, consent and refresh token reuse detection.<br>
-<a href="https://auth-server-demo.onrender.com/">Live</a> · <a href="https://csjony.github.io/auth-server/">Demo</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/csjony/ai-support-assistant"><img src="assets/ai-support-assistant.jpg" alt="AI support assistant guardrails"></a>
-<b><a href="https://github.com/csjony/ai-support-assistant">AI support assistant</a></b> · Claude API, Next.js<br>
-A support chat with real guardrails: PII redaction, injection checks, rate limits and a daily spending cap.<br>
-<a href="https://csjony.github.io/ai-support-assistant/">Try the guardrails</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/csjony/aws-deploy"><img src="assets/aws-deploy.jpg" alt="AWS deploy architecture page"></a>
-<b><a href="https://github.com/csjony/aws-deploy">AWS deploy</a></b> · Terraform, ECS Fargate, RDS<br>
-Production AWS with keyless deploys, 9 terraform tests and 190 security checks passing on every push.<br>
-<a href="https://csjony.github.io/aws-deploy/">Architecture page</a>
+<b>More below</b><br>
+25 more projects across backend, full-stack, AI and cloud. Projects with a <b>Live</b> link run on free servers that sleep when idle, so the first visit can take about a minute.
 </td>
 </tr>
 </table>
 
 ## All projects, by area
 
-**Backend and APIs**
+**Servers, cloud and security**
+
+| Project | What it is | Stack | |
+| --- | --- | --- | --- |
+| [Self-hosting stack](https://github.com/csjony/self-hosting-stack) | Servers hardened and audited in CI, TLS A+ | Ansible, Terraform, Proxmox, Nginx | [Demo](https://csjony.github.io/self-hosting-stack/) |
+| [Patchwatch](https://github.com/csjony/patchwatch) | Security review for AI-written code, as a PR gate | Python, Semgrep, FastAPI, OIDC, SARIF | [Demo](https://csjony.github.io/patchwatch/) |
+| [AWS deploy](https://github.com/csjony/aws-deploy) | Production AWS, tested and security-scanned | Terraform, ECS Fargate, RDS | [Demo](https://csjony.github.io/aws-deploy/) |
+| [Auth server](https://github.com/csjony/auth-server) | OAuth 2.1 and OpenID Connect with MFA | NestJS, Prisma, PostgreSQL | [Live](https://auth-server-demo.onrender.com/) · [Demo](https://csjony.github.io/auth-server/) |
+| [Logsift](https://github.com/csjony/logsift) | Log search and summaries | Rust, WebAssembly | [Try it](https://csjony.github.io/logsift/) |
+
+**Payments and crypto**
 
 | Project | What it is | Stack | |
 | --- | --- | --- | --- |
 | [Ledger](https://github.com/csjony/go-ledger) | Payments ledger with an operator console | Go, PostgreSQL, Prometheus | [Live](https://ledger-demo-hk31.onrender.com/) · [Demo](https://csjony.github.io/go-ledger/) |
-| [Stockroom](https://github.com/csjony/gin-inventory-api) | Inventory and orders that never oversell | Go, Gin, MongoDB | [Live](https://stockroom-demo-9arw.onrender.com/) · [Demo](https://csjony.github.io/gin-inventory-api/) |
-| [Billing portal](https://github.com/csjony/laravel-billing) | Subscriptions, proration, dunning and MRR | Laravel, PostgreSQL, Stripe | [Live](https://billing-demo-65fx.onrender.com/) · [Demo](https://csjony.github.io/laravel-billing/) |
-| [Auth server](https://github.com/csjony/auth-server) | OAuth 2.1 and OpenID Connect with MFA | NestJS, Prisma, PostgreSQL | [Live](https://auth-server-demo.onrender.com/) · [Demo](https://csjony.github.io/auth-server/) |
-| [Pulsewire](https://github.com/csjony/pulsewire) | Event ingestion, every event counted once | Go, gRPC, Kafka, ClickHouse, Kubernetes | [Demo](https://csjony.github.io/pulsewire/) |
 | [Riskdesk](https://github.com/csjony/riskdesk) | Fraud and AML review with reasons and an audit trail | TypeScript, Fastify, PostgreSQL, OpenTelemetry | [Demo](https://csjony.github.io/riskdesk/) |
+| [Vaultline](https://github.com/csjony/vaultline) | Lending pool and Solana vault, fuzz and invariant tested | Solidity, Hardhat, Chainlink, Solana, Rust | [Demo](https://csjony.github.io/vaultline/) |
+| [Billing portal](https://github.com/csjony/laravel-billing) | Subscriptions, proration, dunning and MRR | Laravel, PostgreSQL, Stripe | [Live](https://billing-demo-65fx.onrender.com/) · [Demo](https://csjony.github.io/laravel-billing/) |
+| [Stockroom](https://github.com/csjony/gin-inventory-api) | Inventory and orders that never oversell | Go, Gin, MongoDB | [Live](https://stockroom-demo-9arw.onrender.com/) · [Demo](https://csjony.github.io/gin-inventory-api/) |
+
+**Backend and APIs**
+
+| Project | What it is | Stack | |
+| --- | --- | --- | --- |
+| [Pulsewire](https://github.com/csjony/pulsewire) | Event ingestion, every event counted once | Go, gRPC, Kafka, ClickHouse, Kubernetes | [Demo](https://csjony.github.io/pulsewire/) |
 
 **Full-stack web apps**
 
@@ -97,15 +110,10 @@ Production AWS with keyless deploys, 9 terraform tests and 190 security checks p
 | [Kitebase](https://github.com/csjony/kitebase) | MCP server: team docs for AI assistants, with evals in CI | MCP, pgvector, PostgreSQL, Python | [Try it](https://csjony.github.io/kitebase/) |
 | [Etaline](https://github.com/csjony/etaline) | Delivery-time model shipped behind a gate and SLOs | MLflow, int8 ONNX, BigQuery, Pulumi, GCP | [Try it](https://csjony.github.io/etaline/) |
 
-**Cloud, DevOps and tools**
+**Tools**
 
 | Project | What it is | Stack | |
 | --- | --- | --- | --- |
-| [AWS deploy](https://github.com/csjony/aws-deploy) | Production AWS, tested and security-scanned | Terraform, ECS Fargate, RDS | [Demo](https://csjony.github.io/aws-deploy/) |
-| [Self-hosting stack](https://github.com/csjony/self-hosting-stack) | Servers hardened and audited in CI, TLS A+ | Ansible, Terraform, Proxmox, Nginx | [Demo](https://csjony.github.io/self-hosting-stack/) |
-| [Patchwatch](https://github.com/csjony/patchwatch) | Security review for AI-written code, as a PR gate | Python, Semgrep, FastAPI, OIDC, SARIF | [Demo](https://csjony.github.io/patchwatch/) |
-| [Vaultline](https://github.com/csjony/vaultline) | Lending pool and Solana vault, fuzz and invariant tested | Solidity, Hardhat, Chainlink, Solana, Rust | [Demo](https://csjony.github.io/vaultline/) |
-| [Logsift](https://github.com/csjony/logsift) | Log search and summaries | Rust, WebAssembly | [Try it](https://csjony.github.io/logsift/) |
 | [SEO audit CLI](https://github.com/csjony/seo-audit-cli) | Site audits with an HTML report | Python | [Demo](https://csjony.github.io/seo-audit-cli/) |
 | [Video pipeline](https://github.com/csjony/video-assembly-pipeline) | Videos from a JSON storyboard | Python, FFmpeg | [Demo](https://csjony.github.io/video-assembly-pipeline/) |
 
@@ -113,13 +121,13 @@ Production AWS with keyless deploys, 9 terraform tests and 190 security checks p
 
 | Area | Tools |
 | --- | --- |
+| Linux, servers and cloud | AWS, Terraform, Ansible, Linux, Docker, Docker Compose, Nginx, Cloudflare, Proxmox VE |
+| Auth and security | OAuth, OIDC, SSO, Clerk, JWT, OWASP practices, AES-256-GCM, server hardening, vulnerability scanning (Checkov, Trivy, Lynis, testssl.sh) |
+| Blockchain | XRP Ledger (XRPL), Solidity, Solana, crypto payments |
 | Languages | TypeScript, JavaScript, Python, Go, PHP, SQL |
 | Front end | React, Next.js, Tailwind CSS, Vite, WordPress |
 | Backend | Node.js, Express, FastAPI, Django, Gin, Laravel, REST APIs |
 | Data | PostgreSQL, MySQL, MongoDB, SQLite, Convex, ChromaDB |
-| Cloud and infrastructure | AWS, Terraform, Ansible, Linux, Docker, Docker Compose, Nginx, Cloudflare, Proxmox VE |
-| Auth and security | OAuth, OIDC, SSO, Clerk, JWT, OWASP practices, AES-256-GCM, server hardening, vulnerability scanning (Checkov, Trivy, Lynis, testssl.sh) |
-| Blockchain | XRP Ledger (XRPL), Solidity, Solana, crypto payments |
 | AI and automation | LLM integration, RAG, LiteLLM, OpenRouter, n8n, Claude Code, Cursor |
 | Observability and tooling | Git, GitHub Actions, Sentry, Datadog |
 
