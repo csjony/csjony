@@ -38,7 +38,7 @@ Fraud and AML review: rules that explain each alert, cases with a second-person 
 <a href="https://csjony.github.io/go-ledger/"><img src="assets/go-ledger.jpg" alt="Ledger: the operator console with transfer volume and recent transfers"></a>
 <b><a href="https://github.com/csjony/go-ledger">Ledger</a></b> · Go, PostgreSQL, Prometheus<br>
 A payments ledger: exactly-once transfers under concurrency, refunds, signed webhooks and bank reconciliation.<br>
-<a href="https://ledger-demo-hk31.onrender.com/">Live</a> · <a href="https://csjony.github.io/go-ledger/">Demo</a>
+<a href="https://csjony.github.io/go-ledger/app/">Open the console</a> · <a href="https://ledger-demo-hk31.onrender.com/">Live server</a>
 </td>
 </tr>
 <tr>
@@ -50,7 +50,7 @@ A lending pool with an oracle that refuses to guess, fuzz and invariant tested, 
 </td>
 <td width="50%" valign="top">
 <b>More below</b><br>
-25 more projects across backend, full-stack, AI and cloud. Projects with a <b>Live</b> link run on free servers that sleep when idle, so the first visit can take about a minute.
+25 more projects across backend, full-stack, AI and cloud. <b>Open the app</b> opens at once from data recorded from the real server; a <b>Live server</b> runs on a free host that sleeps when idle, so its first visit can take about a minute.
 </td>
 </tr>
 </table>
@@ -64,18 +64,18 @@ A lending pool with an oracle that refuses to guess, fuzz and invariant tested, 
 | [Self-hosting stack](https://github.com/csjony/self-hosting-stack) | Servers hardened and audited in CI, TLS A+ | Ansible, Terraform, Proxmox, Nginx | [Demo](https://csjony.github.io/self-hosting-stack/) |
 | [Patchwatch](https://github.com/csjony/patchwatch) | Security review for AI-written code, as a PR gate | Python, Semgrep, FastAPI, OIDC, SARIF | [Demo](https://csjony.github.io/patchwatch/) |
 | [AWS deploy](https://github.com/csjony/aws-deploy) | Production AWS, tested and security-scanned | Terraform, ECS Fargate, RDS | [Demo](https://csjony.github.io/aws-deploy/) |
-| [Auth server](https://github.com/csjony/auth-server) | OAuth 2.1 and OpenID Connect with MFA | NestJS, Prisma, PostgreSQL | [Live](https://auth-server-demo.onrender.com/) · [Demo](https://csjony.github.io/auth-server/) |
+| [Auth server](https://github.com/csjony/auth-server) | OAuth 2.1 and OpenID Connect with MFA | NestJS, Prisma, PostgreSQL | [Tour](https://csjony.github.io/auth-server/) · [Live server](https://auth-server-demo.onrender.com/) |
 | [Logsift](https://github.com/csjony/logsift) | Log search and summaries | Rust, WebAssembly | [Try it](https://csjony.github.io/logsift/) |
 
 **Payments and crypto**
 
 | Project | What it is | Stack | |
 | --- | --- | --- | --- |
-| [Ledger](https://github.com/csjony/go-ledger) | Payments ledger with an operator console | Go, PostgreSQL, Prometheus | [Live](https://ledger-demo-hk31.onrender.com/) · [Demo](https://csjony.github.io/go-ledger/) |
+| [Ledger](https://github.com/csjony/go-ledger) | Payments ledger with an operator console | Go, PostgreSQL, Prometheus | [Open the app](https://csjony.github.io/go-ledger/app/) · [Live server](https://ledger-demo-hk31.onrender.com/) |
 | [Riskdesk](https://github.com/csjony/riskdesk) | Fraud and AML review with reasons and an audit trail | TypeScript, Fastify, PostgreSQL, OpenTelemetry | [Demo](https://csjony.github.io/riskdesk/) |
 | [Vaultline](https://github.com/csjony/vaultline) | Lending pool and Solana vault, fuzz and invariant tested | Solidity, Hardhat, Chainlink, Solana, Rust | [Demo](https://csjony.github.io/vaultline/) |
-| [Billing portal](https://github.com/csjony/laravel-billing) | Subscriptions, proration, dunning and MRR | Laravel, PostgreSQL, Stripe | [Live](https://billing-demo-65fx.onrender.com/) · [Demo](https://csjony.github.io/laravel-billing/) |
-| [Stockroom](https://github.com/csjony/gin-inventory-api) | Inventory and orders that never oversell | Go, Gin, MongoDB | [Live](https://stockroom-demo-9arw.onrender.com/) · [Demo](https://csjony.github.io/gin-inventory-api/) |
+| [Billing portal](https://github.com/csjony/laravel-billing) | Subscriptions, proration, dunning and MRR | Laravel, PostgreSQL, Stripe | [Open the app](https://csjony.github.io/laravel-billing/app/) · [Live server](https://billing-demo-65fx.onrender.com/) |
+| [Stockroom](https://github.com/csjony/gin-inventory-api) | Inventory and orders that never oversell | Go, Gin, MongoDB | [Open the app](https://csjony.github.io/gin-inventory-api/app/) · [Live server](https://stockroom-demo-9arw.onrender.com/) |
 
 **Backend and APIs**
 
@@ -87,12 +87,12 @@ A lending pool with an oracle that refuses to guess, fuzz and invariant tested, 
 
 | Project | What it is | Stack | |
 | --- | --- | --- | --- |
-| [Spendwise](https://github.com/csjony/expense-api) | Household money, budgets and insights | FastAPI, PostgreSQL | [Live](https://spendwise-demo-4cq2.onrender.com/) · [Demo](https://csjony.github.io/expense-api/) |
-| [Helpdesk](https://github.com/csjony/django-helpdesk) | Support desk with SLA clocks | Django, MySQL | [Live](https://helpdesk-demo-eykj.onrender.com/) · [Demo](https://csjony.github.io/django-helpdesk/) |
-| [Bookable](https://github.com/csjony/bookable) | Room and desk booking, no double bookings | Symfony, PostgreSQL | [Live](https://bookable-demo.onrender.com/) · [Demo](https://csjony.github.io/bookable/) |
-| [Rosterly](https://github.com/csjony/rosterly) | Shift and leave planning | Spring Boot, Angular, Azure | [Live](https://rosterly-demo.onrender.com/) · [Demo](https://csjony.github.io/rosterly/) |
+| [Spendwise](https://github.com/csjony/expense-api) | Household money, budgets and insights | FastAPI, PostgreSQL | [Open the app](https://csjony.github.io/expense-api/app/) · [Live server](https://spendwise-demo-4cq2.onrender.com/) |
+| [Helpdesk](https://github.com/csjony/django-helpdesk) | Support desk with SLA clocks | Django, MySQL | [Tour](https://csjony.github.io/django-helpdesk/) · [Live server](https://helpdesk-demo-eykj.onrender.com/) |
+| [Bookable](https://github.com/csjony/bookable) | Room and desk booking, no double bookings | Symfony, PostgreSQL | [Open the app](https://csjony.github.io/bookable/app/) · [Live server](https://bookable-demo.onrender.com/) |
+| [Rosterly](https://github.com/csjony/rosterly) | Shift and leave planning | Spring Boot, Angular, Azure | [Open the app](https://csjony.github.io/rosterly/app/) · [Live server](https://rosterly-demo.onrender.com/) |
 | [Fieldbook](https://github.com/csjony/fieldbook) | Field service scheduling | Vue 3, GraphQL, Temporal, PostgreSQL RLS | [Try it](https://csjony.github.io/fieldbook/) |
-| [Livepoll](https://github.com/csjony/livepoll) | Live polls, word clouds and Q&A | Elixir, Phoenix LiveView | [Live](https://livepoll-demo.onrender.com/) · [Demo](https://csjony.github.io/livepoll/) |
+| [Livepoll](https://github.com/csjony/livepoll) | Live polls, word clouds and Q&A | Elixir, Phoenix LiveView | [Tour](https://csjony.github.io/livepoll/) · [Live server](https://livepoll-demo.onrender.com/) |
 | [LendLoop](https://github.com/csjony/lendloop) | Neighbourhood tool lending | Next.js, Convex, Clerk, n8n | [Demo](https://csjony.github.io/lendloop/) |
 | [Event RSVP](https://github.com/csjony/wp-event-rsvp) | WordPress plugin with a waiting list | PHP, WordPress | [Try it](https://csjony.github.io/wp-event-rsvp/) |
 | [Waitwell](https://github.com/csjony/waitwell) | Live walk-in waitlist, staff board and phone widget | NestJS, tRPC, Nuxt, Svelte, PostgreSQL | [Try it](https://csjony.github.io/waitwell/demo/) |
