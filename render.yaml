@@ -1,6 +1,7 @@
 # One Render Blueprint for the live demos of the portfolio projects.
 # Every service is on Render's free plan: it sleeps after 15 minutes without visits
 # and takes about a minute to wake. Each demo reloads its made-up data when it starts.
+# Render deploys a push to main once its CI checks pass (needs GitHub connected in Render).
 #
 # The PostgreSQL databases live in one free Neon project. Each service gets that
 # project's connection string as NEON_URL (asked for once, when the Blueprint is
@@ -12,6 +13,7 @@ services:
     runtime: docker
     repo: https://github.com/csjony/livepoll
     branch: main
+    autoDeployTrigger: checksPass
     plan: free
     region: frankfurt
     healthCheckPath: /
@@ -30,6 +32,7 @@ services:
     runtime: docker
     repo: https://github.com/csjony/rosterly
     branch: main
+    autoDeployTrigger: checksPass
     dockerfilePath: ./demo.Dockerfile
     plan: free
     region: frankfurt
@@ -47,6 +50,7 @@ services:
     runtime: docker
     repo: https://github.com/csjony/bookable
     branch: main
+    autoDeployTrigger: checksPass
     plan: free
     region: frankfurt
     healthCheckPath: /config.json
@@ -65,6 +69,7 @@ services:
     runtime: docker
     repo: https://github.com/csjony/django-helpdesk
     branch: main
+    autoDeployTrigger: checksPass
     plan: free
     region: frankfurt
     healthCheckPath: /healthz
@@ -84,6 +89,7 @@ services:
     runtime: docker
     repo: https://github.com/csjony/expense-api
     branch: main
+    autoDeployTrigger: checksPass
     plan: free
     region: frankfurt
     healthCheckPath: /health
@@ -102,6 +108,7 @@ services:
     runtime: docker
     repo: https://github.com/csjony/go-ledger
     branch: main
+    autoDeployTrigger: checksPass
     plan: free
     region: frankfurt
     healthCheckPath: /healthz
@@ -118,6 +125,7 @@ services:
     runtime: docker
     repo: https://github.com/csjony/auth-server
     branch: main
+    autoDeployTrigger: checksPass
     plan: free
     region: frankfurt
     healthCheckPath: /.well-known/openid-configuration
@@ -134,6 +142,7 @@ services:
     runtime: docker
     repo: https://github.com/csjony/laravel-billing
     branch: main
+    autoDeployTrigger: checksPass
     plan: free
     region: frankfurt
     healthCheckPath: /demo/config
@@ -166,6 +175,7 @@ services:
     runtime: docker
     repo: https://github.com/csjony/gin-inventory-api
     branch: main
+    autoDeployTrigger: checksPass
     plan: free
     region: frankfurt
     healthCheckPath: /healthz
